@@ -93,6 +93,7 @@
   errors: {
     login: ["Incorrect username/password combination"],
     uploadPhoto: ["Photo title cannot be blank"],
+    createAlbum: ["Album title cannot be blank"],
   },
   session: { currentUserId: 1 }
 }
