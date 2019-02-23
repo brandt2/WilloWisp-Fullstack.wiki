@@ -9,8 +9,8 @@ Tags
 ### 1. Hosting on Heroku (02/26/2019)
 ### 2. New account creation, login, and guest/demo login (02/28/2019, 2 days)
 * Users can sign up, sign in, log out
-* Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can use a demo login to try using the site
+* Users cannot use certain features without logging in (uploading photos & commenting on photos)
 3. Chirps (04/06/2018, 2 days)
 Logged in users can create chirps
 Users can view a list chirps
