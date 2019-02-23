@@ -6,11 +6,11 @@ Albums
 Comments
 Tags
 
-### 1. Hosting on Heroku (04/03/2018)
-2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
-Users can sign up, sign in, log out
-Users can use a demo login to try the site
-Users can't use certain features without logging in (creating chirps & likes)
+### 1. Hosting on Heroku (02/26/2019)
+### 2. New account creation, login, and guest/demo login (02/28/2019, 2 days)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating chirps & likes)
 3. Chirps (04/06/2018, 2 days)
 Logged in users can create chirps
 Users can view a list chirps
