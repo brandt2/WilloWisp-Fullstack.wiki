@@ -1,11 +1,6 @@
 # MVP List
 Will-o'-Wisp, a Flickr clone, is a social media application that allows users to publicly share uploaded photos that other users can view and comment on.
 
-Photos
-Albums
-Comments
-Tags
-
 ### 1. Hosting on Heroku (02/26/2019)
 ### 2. New account creation, login, and guest/demo login (02/28/2019, 2 days)
 * Users can sign up, sign in, log out
