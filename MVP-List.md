@@ -17,10 +17,9 @@ Tags
 * Logged in users can edit existing photos
 ### 4. Comments (03/04/2019, 2 days)
 * Logged in users can can comment on individual photos
-* The like count is displayed for each chirp
 ### 5. Albums (03/06/2019, 2 day)
-* Users have a private dashboard of other user's chirps
-* Users have a public profile of their own chirps
+* Users can create albums with photos in it
+* Users can make as many albums as they want
 ### 6. Tags (03/07/2019, 1 day)
-* Users can search for other users through text to see that user's profile
+* tags can be added to photos
 ### 7. Production README (03/08/2019, 1 day)
