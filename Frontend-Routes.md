@@ -22,3 +22,11 @@ The following routes will be defined in `App` and rendered between `NavBar` and 
   * `PhotoShow`
 * `/photos/:photoId/edit`
   * `PhotoForm`
+* `/albums`
+  * `AlbumIndex`
+* `/albums/:albumId`
+  * `AlbumShow`
+* `/albums/new`
+  * `AlbumForm`
+* `/albums/:albumId/edit`
+  * `AlbumForm`
