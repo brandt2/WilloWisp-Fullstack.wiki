@@ -3,6 +3,7 @@
 ### HTML
 * `GET /` `StaticPagesController#root`
 
+### API Endpoints
 `users`
 * `GET /api/users` return the user information
 * `POST /api/users` sign up
