@@ -16,3 +16,9 @@ The following routes will be defined in `App` and rendered between `NavBar` and 
   * `UserShow`
 * `/photos`
   * `PhotoIndex`
+* `/photos/new`
+  * `PhotoForm`
+* `/photos/:photoId`
+  * `PhotoShow`
+* `/photos/:photoId/edit`
+  * `PhotoForm`
