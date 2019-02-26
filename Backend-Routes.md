@@ -33,4 +33,5 @@
 
 `tag`
 * `POST /api/photos/:id/tags` create a new tag for a photo
+* `PATCH /api/tags/:id` edits a tag
 * `DELETE /api/tags/:id` deletes a tag
