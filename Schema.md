@@ -1,4 +1,4 @@
-## Users table
+## `Users table`
 
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
@@ -16,7 +16,7 @@
 + index on `email`, unique: true
 + index on `session_token`, unique: true
 
-## Photos
+## `Photos`
 
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
@@ -31,7 +31,7 @@
 + index on `owner_id`
 
 
-## Albums
+## `Albums`
 
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
@@ -45,7 +45,7 @@
 + `owner_id` references `users`
 + index on `owner_id`
 
-## Photo-Albums
+## `Photo-Albums`
 
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
@@ -59,7 +59,7 @@
 + `photo_id` references `photos`
 + index on `owner_id` and `photo_id`
 
-## Comments
+## `Comments`
 
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
@@ -74,7 +74,7 @@
 + `photo_id` references `photos`
 + index on `owner_id` and `photo_id`
 
-## Tags
+## `Tags`
 
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
