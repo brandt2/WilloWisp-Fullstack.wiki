@@ -13,14 +13,14 @@ Will-o'-Wisp, a Flickr clone, is a social media application that allows users to
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 4. Comments (03/04/2019, 2 days)
-* Logged in users can can comment on individual photos
+### 4. Albums (03/06/2019, 2 day)
+* Users can create albums with photos in it
+* Users can make as many albums as they want
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 5. Albums (03/06/2019, 2 day)
-* Users can create albums with photos in it
-* Users can make as many albums as they want
+### 5. Comments (03/04/2019, 2 days)
+* Logged in users can can comment on individual photos
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
