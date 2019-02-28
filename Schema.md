@@ -21,13 +21,14 @@
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
-| `title`           | string        | not null                       |
+| `title`           | string        | not null, indexed              |
 | `description`     | string        |                                |
 | `owner_id`        | integer       | not null, indexed, foreign key |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 
 + `owner_id` references `users`
++ index on `title`
 + index on `owner_id`
 
 
