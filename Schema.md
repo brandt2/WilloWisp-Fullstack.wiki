@@ -52,13 +52,13 @@
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
 | `photo_id`        | string        | not null, indexed, foreign key |
-| `user_id`         | integer       | not null, indexed, foreign key |
+| `album_id`        | integer       | not null, indexed, foreign key |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 
-+ `user_id` references `users`
++ `album_id` references `albums`
 + `photo_id` references `photos`
-+ index on `user_id` and `photo_id`
++ index on `album_id` and `photo_id`
 
 ## `Comments`
 
