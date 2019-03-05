@@ -46,19 +46,19 @@
 + `user_id` references `users`
 + index on `owner_id`
 
-## `Photo-Albums`
+## `PhotoAlbums`
 
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
 | `photo_id`        | string        | not null, indexed, foreign key |
-| `owner_id`        | integer       | not null, indexed, foreign key |
+| `user_id`         | integer       | not null, indexed, foreign key |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 
-+ `owner_id` references `users`
++ `user_id` references `users`
 + `photo_id` references `photos`
-+ index on `owner_id` and `photo_id`
++ index on `user_id` and `photo_id`
 
 ## `Comments`
 
