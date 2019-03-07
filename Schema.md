@@ -65,15 +65,15 @@
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
-| `owner_id`        | integer       | not null, indexed, foreign key |
+| `user_id`         | integer       | not null, indexed, foreign key |
 | `photo_id`        | string        | not null, indexed, foreign key |
 | `body`            | string        | not null                       |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 
-+ `owner_id` references `users`
++ `user_id` references `users`
 + `photo_id` references `photos`
-+ index on `owner_id` and `photo_id`
++ index on `user_id` and `photo_id`
 
 ## `Tags`
 
